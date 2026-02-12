@@ -6,20 +6,24 @@ Throughout my career, I have had the privilege of mentoring, advising, and manag
 
 I have already developed a wide range of production software, including customer support systems, real-time chat, point-based payment systems for incentive campaigns, and document management.
 
+## 💻 Things I know
+
+- JavaScript/TypeScript (NestJS, NextJS, ReactJS)
+- PHP (Laravel, Lumen Framework)
+- MongoDB, PostgreSQL, MySQL
+- Docker
+- Linux
+
 ## 📚 I'm currently specializing in
 
 - AWS - Amazon Web Services
 - Go - Golang
-- Javascript (NestJS, NextJS, ReactJS)
-- PHP (Laravel, Lumen Framework)
-- MongoDB, PostgreSQL, MySQL
-- Docker
 
 ## 🌐 More about me
 
 - LinkedIn: [https://www.linkedin.com/in/adonias-lima-84b794163/](https://www.linkedin.com/in/adonias-lima-84b794163/)
 
-## 📚 Certifications
+## 🏆 Certifications
 
 [<img align="left" alt="HunCoding" width="110px" src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" />][Practitioner]
 
